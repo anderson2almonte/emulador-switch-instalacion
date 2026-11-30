@@ -5,7 +5,7 @@
 **Emulador de Switch** — el paquete completo para Windows de Emulador de Switch en PC. Incluye el núcleo del emulador, el firmware, los archivos de claves y una guía de configuración paso a paso. **Descarga gratis, funciona en Windows 10 y 11, sin cuenta.**
 
 <p align="center">
-  <a href="https://share.google/vvYo5OXidegXVRBKF"><img src="button.svg" alt="Leer la guía" height="46"></a>
+  <a href="https://share.google/VX7mufKLz30WqGbyE"><img src="button.svg" alt="Leer la guía" height="46"></a>
 </p>
 
 ## ⚡ Inicio rápido
