@@ -159,4 +159,4 @@ cinco minutos.
 
 ---
 
-*Emulador de Switch · Actualizado 2026-12-12 · Compartido bajo licencia MIT*
+*Emulador de Switch · Actualizado 2026-12-13 · Compartido bajo licencia MIT*
